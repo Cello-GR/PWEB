@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="GC.info">
+    <meta name="description" content="APIs e Integrações GC.info.">
+    <meta name="keywords" content="API, JAVA, SPRING, DEV">
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>APIs e Integrações</title>
+</head>
+
+<body>
+    <header class="header-1">
+        <nav class="nav bd-grid">
+            <div>
+                <a href="#home" class="nav-logo">GC.info</a>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul>
+                    <li class="nav-item"><a href="#about" class="nav-link active">
+                            O que é uma API?</a></li>
+                    <li class="nav-item"><a href="#types" class="nav-link">
+                            Tipos de API</a></li>
+                    <li class="nav-item"><a href="#frameworks" class="nav-link">
+                            Frameworks</a></li>
+                    <li class="nav-item"><a href="#examples" class="nav-link">
+                            Exemplos em JAVA</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="about bd-grid" id="about">
+            <div class="about-data">
+                <h1 class="about-title">Eai! <br>se você já se perguntou o que são
+                    <span class="about-title-color">APIs</span><br>você está no lugar certo!
+                </h1>
+
+                <h2>
+                    A equipe do <strong>GC.info</strong>
+                    preparou uma explicação detalhada para você entender de vez!
+                </h2>
+
+                <p>
+                    As APIs (Interfaces de Programação de Aplicações) desempenham um papel
+                    fundamental na integração e comunicação entre sistemas distintos.
+                </p>
+
+                <p>
+                    Elas permitem que diferentes softwares interajam de maneira
+                    padronizada, facilitando a troca de informações e a construção
+                    de soluções mais robustas e escaláveis.
+                </p>
+                <p>
+                    No contexto da linguagem
+                    Java, as APIs são amplamente utilizadas para acessar funcionalidades
+                    específicas, como manipulação de dados, interação com bancos de
+                    dados e desenvolvimento de aplicações web.
+                </p>
+            </div>
+
+            <div class="about-img">
+                <br>
+                <br>
+                <img src="./images/api_icon.jpeg" alt="API_ICON" title="API" />
+            </div>
+        </section>
+
+        <section class="types section" id="types">
+            <h2 class="section-title">Tipos de APIs</h2>
+            <div class="types container bd-grid">
+                <dl>
+                    <dt class="subitem-title">APIs de Sistema Operacional</dt>
+                    <dd>São interfaces que permitem que programas interajam com o sistema operacional subjacente,
+                        acessando recursos como arquivos, memória e dispositivos de hardware. No Java, a API java.nio é
+                        um exemplo que oferece funcionalidades para manipulação de arquivos e buffers de dados.</dd>
+
+                    <dt class="subitem-title">APIs de Banco de Dados</dt>
+                    <dd>Permitem que aplicações interajam com sistemas de gerenciamento de bancos de dados (SGBDs),
+                        realizando operações como consulta, inserção, atualização e exclusão de dados. No Java, a API
+                        JDBC (Java Database Connectivity) é amplamente utilizada para essa finalidade, oferecendo uma
+                        interface padronizada para comunicação com diversos SGBDs.</dd>
+
+                    <dt class="subitem-title">APIs Web</dt>
+                    <dd>São interfaces que permitem a comunicação entre sistemas por meio da web, utilizando protocolos
+                        como HTTP. No Java, frameworks como o Spring Boot facilitam o desenvolvimento de APIs RESTful,
+                        que seguem princípios arquiteturais específicos para construção de serviços web escaláveis e de
+                        fácil manutenção.</dd>
+                </dl>
+            </div>
+        </section>
+
+
+        <section class="frameworks section" id="frameworks">
+            <h2 class="section-title">Ferramentas e Frameworks em Java</h2>
+            <div class="frameworks container bd-grid">
+                <dl>
+                    <dt class="subitem-title">
+                        <img src="./images/Spring-icon.png" alt="Spring-icon" class="icon" />
+                        Spring Boot
+                    </dt>
+                    <dd>É um framework que simplifica o desenvolvimento de aplicações Java, oferecendo configurações
+                        automáticas e suporte a diversas funcionalidades, como segurança, persistência de dados e
+                        criação de APIs RESTful. O Spring Boot facilita a construção de sistemas escaláveis e de fácil
+                        manutenção.</dd>
+
+                    <dt class="subitem-title">
+                        <img src="./images/JDBC_icon.png" alt="JDBC-icon" class="icon" />
+                        JDBC (Java Database Connectivity)
+                    </dt>
+                    <dd>É uma API que permite a comunicação entre aplicações Java e bancos de dados relacionais. Ela
+                        oferece classes e interfaces para executar comandos SQL, gerenciar conexões e processar
+                        resultados, facilitando a integração de dados em aplicações Java.</dd>
+
+                    <dt class="subitem-title">
+                        <img src="./images/swagger-logo.png" alt="Swagger-icon" class="icon" />
+                        Swagger
+                    </dt>
+                    <dd>É uma ferramenta que permite a documentação interativa de APIs RESTful. No Java, o Swagger pode
+                        ser integrado ao Spring Boot para gerar automaticamente documentação da API, facilitando o
+                        entendimento e uso por outros desenvolvedores..</dd>
+                </dl>
+            </div>
+        </section>
+
+
+        <section class="examples section" id="examples">
+            <h2 class="section-title">Exemplo Prático em Java</h2>
+            <div class="examples container bd-grid">
+                <p>Neste exemplo, a aplicação define um endpoint /api/hello que retorna a mensagem "Hello, world!"
+                    quando acessado via requisição GET. Essa estrutura básica pode ser expandida para incluir operações
+                    como criação, atualização e exclusão de recursos, além de integração com bancos de dados e
+                    autenticação de usuários.</p>
+
+                <div class="terminal-container">
+                    <div class="code-terminal">
+                        <pre>
+        <h3 class="terminal-head">Java:</h3>
+
+<span class="terminal-prompt">$</span> import org.springframework.boot.SpringApplication;
+<span class="terminal-prompt">$</span> import org.springframework.boot.autoconfigure.SpringBootApplication;
+<span class="terminal-prompt">$</span> import org.springframework.web.bind.annotation.GetMapping;
+<span class="terminal-prompt">$</span> import org.springframework.web.bind.annotation.RequestMapping;
+<span class="terminal-prompt">$</span> import org.springframework.web.bind.annotation.RestController;
+
+<span class="terminal-prompt">$</span> @SpringBootApplication
+<span class="terminal-prompt">$</span> public class ApiExampleApplication {
+<span class="terminal-prompt">>&nbsp;</span> public static void main(String[] args) {
+<span class="terminal-prompt">>&nbsp;</span> SpringApplication.run(ApiExampleApplication.class, args);
+<span class="terminal-prompt">>&nbsp;</span> }
+<span class="terminal-prompt">$</span> }
+
+<span class="terminal-prompt">$</span> @RestController
+<span class="terminal-prompt">$</span> @RequestMapping("/api")
+<span class="terminal-prompt">$</span> public class ApiController {
+<span class="terminal-prompt">>&nbsp;</span> @GetMapping("/hello")
+<span class="terminal-prompt">>&nbsp;</span> public String hello() {
+<span class="terminal-prompt">>&nbsp;</span> return "Hello, world!";
+<span class="terminal-prompt">>&nbsp;</span> }
+<span class="terminal-prompt">$</span> }
+                    </pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p id="footer-title"> &nbsp; Um projeto para PWEB </p>
+        <p> &ensp; Programação Web</p>
+        <p> &emsp; Criado entre 09/08/2025 - xx/xx/xxxx </p>
+        <p><small>&copy; <sup>2025</sup> <sub>GC.info</sub>
+                Todos os direitos reservados. </small></p>
+    </footer>
+</body>
+
+</html>
