@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classe Conta</title>
+</head>
+
+<body>
+    <h2>Conta Corrente</h2>
+    <label>Nome: <input type="text" id="nomeCorrente"></label><br>
+    <label>Banco: <input type="text" id="bancoCorrente"></label><br>
+    <label>Número da Conta: <input type="text" id="numContaCorrente"></label><br>
+    <label>Saldo: <input type="number" id="saldoCorrente"></label><br>
+    <label>Saldo Especial: <input type="number" id="saldoEspecial"></label><br>
+
+    <h2>Conta Poupança</h2>
+    <label>Nome: <input type="text" id="nomePoupanca"></label><br>
+    <label>Banco: <input type="text" id="bancoPoupanca"></label><br>
+    <label>Número da Conta: <input type="text" id="numContaPoupanca"></label><br>
+    <label>Saldo: <input type="number" id="saldoPoupanca"></label><br>
+    <label>Juros: <input type="number" id="juros"></label><br>
+
+    <button onclick="criarContas()">Criar e Mostrar Contas</button>
+
+    <script>
+        class Conta {
+            constructor() {
+                this._nome;
+                this._banco;
+                this._numeroDaConta;
+                this._saldo;
+            }
+            setNome(value) {
+                this._nome = value;
+            }
+            getNome() {
+                return this._nome;
+            }
+
+            setBanco(value) {
+                this._banco = value;
+            }
+            getBanco() {
+                return this._banco;
+            }
+            setNumeroDaConta(value) {
+                this._numeroDaConta = value;
+            }
+            getNumeroDaConta() {
+                return this._numeroDaConta;
+            }
+            setSaldo(value) {
+                this._saldo = value;
+            }
+            getSaldo() {
+                return this._saldo;
+            }
+        }
+
+        class Corrente extends Conta {
+            constructor() {
+                super();
+                this._SaldoEspecial;
+            }
+            setSaldoEspecial(value) {
+                this._SaldoEspecial = value;
+            }
+            getSaldoEspecial() {
+                return this._SaldoEspecial;
+            }
+        }
+
+        class Poupanca extends Conta {
+            constructor() {
+                super();
+                this._Juros;
+            }
+            setJuros(value) {
+                this._Juros = value;
+            }
+            getJuros() {
+                return this._Juros;
+            }
+        }
+
+        function criarContas() {
+            let corrente = new Corrente();
+            corrente.setNome(document.getElementById("nomeCorrente").value);
+            corrente.setBanco(document.getElementById("bancoCorrente").value);
+            corrente.setNumeroDaConta(document.getElementById("numContaCorrente").value);
+            corrente.setSaldo(parseInt(document.getElementById("saldoCorrente").value));
+            corrente.setSaldoEspecial(parseInt(document.getElementById("saldoEspecial").value));
+
+
+            let poupanca = new Poupanca();
+            poupanca.setNome(document.getElementById("nomePoupanca").value);
+            poupanca.setBanco(document.getElementById("bancoPoupanca").value);
+            poupanca.setNumeroDaConta(document.getElementById("numContaPoupanca").value);
+            poupanca.setSaldo(parseInt(document.getElementById("saldoPoupanca").value));
+            poupanca.setJuros(parseInt(document.getElementById("juros").value));
+        
+        alert(`Conta corrente:\n 
+                Nome: ${corrente.getNome()}\n
+                Banco: ${corrente.getBanco()}\n
+                Numero da Conta: ${corrente.getNumeroDaConta()}\n
+                Saldo: ${corrente.getSaldo()}\n
+                Saldo especial: ${corrente.getSaldoEspecial()}\n
+                \n Conta Poupança:\n
+                Nome: ${poupanca.getNome()}\n
+                Banco: ${poupanca.getBanco()}\n
+                Numero da Conta: ${poupanca.getNumeroDaConta()}\n
+                Saldo: ${poupanca.getSaldo()}\n
+                Juros ${poupanca.getJuros()}`);
+        }
+
+    </script>
+</body>
+
+</html>
